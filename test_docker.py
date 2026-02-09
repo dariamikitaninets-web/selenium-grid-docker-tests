@@ -34,7 +34,7 @@ def test_duckduckgo_search_results():
         driver.get("https://duckduckgo.com/")
         # Найти поле поиска на главной странице
         search_input = WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.ID, "searchbox_input"))
+            EC.element_to_be_clickable((By.NAME, "q"))
         )
         search_input.send_keys("Нетология")
         search_input.send_keys(Keys.RETURN)
