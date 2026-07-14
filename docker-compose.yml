@@ -1,0 +1,8 @@
+services:
+  selenium:
+    image: selenium/standalone-chromium@sha256:9b10a9ccf68e3a18153a68a0705577157e20665d88d00bd4393a42e5839aa3d3
+    container_name: selenium-grid-chromium
+    shm_size: 2gb
+    ports:
+      - "4444:4444"
+      - "7900:7900"
